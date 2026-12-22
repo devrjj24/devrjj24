@@ -1,16 +1,25 @@
-## Hi there 👋
+# Bonjour, moi c’est Mouhamadou Moustapha Thaim 👋
 
-<!--
-**devrjj24/devrjj24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en BTS Réseaux & Télécommunications au CEDT G15 et en Licence PC à la FST de Dakar.
 
-Here are some ideas to get you started:
+## À propos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Je m’intéresse aux réseaux informatiques, aux télécommunications et à [un autre domaine qui t’intéresse].
+- 🔭 Je travaille sur [un projet en cours].
+- 📚 J’apprends actuellement [une technologie ou une compétence].
+
+## Compétences
+
+[Ajoute ici tes langages, outils et technologies]
+
+## Projets
+
+- **[Nom du projet]** — [courte description] · [Lien vers le dépôt]
+- **[Nom du projet]** — [courte description] · [Lien vers le dépôt]
+
+## Me contacter
+
+- LinkedIn : [lien vers ton profil]
+- Email : [ton adresse email]
+
+<!-- Modifie librement ce README au fil de tes projets et de tes apprentissages. -->
